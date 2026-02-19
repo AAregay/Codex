@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Personal website for Alex Carter, product-minded software engineer." />
+    <title>Alex Carter | Personal Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a class="brand" href="#home">Alex Carter</a>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links">
+          ☰
+        </button>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero container">
+        <p class="eyebrow">Software Engineer · Builder · Lifelong Learner</p>
+        <h1>Hi, I’m Alex. I design and build digital products people love using.</h1>
+        <p class="hero-copy">
+          I’m focused on creating reliable, user-centered experiences from idea to launch.
+          I enjoy full-stack development, product strategy, and mentoring growing teams.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Let’s Work Together</a>
+          <a class="btn btn-secondary" href="#projects">See My Work</a>
+        </div>
+      </section>
+
+      <section class="about container" id="about">
+        <h2>About Me</h2>
+        <p>
+          I’m a product-minded engineer with 7+ years of experience building modern web apps.
+          I thrive in collaborative environments where technical excellence and customer impact
+          go hand in hand.
+        </p>
+      </section>
+
+      <section class="projects container" id="projects">
+        <h2>Featured Projects</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Insight Dashboard</h3>
+            <p>Built a data-rich analytics platform used by 20K+ monthly users.</p>
+            <span>React · TypeScript · Node.js</span>
+          </article>
+          <article class="card">
+            <h3>Workflow Automator</h3>
+            <p>Developed automation tooling that reduced manual ops work by 35%.</p>
+            <span>Python · FastAPI · PostgreSQL</span>
+          </article>
+          <article class="card">
+            <h3>Customer Portal Redesign</h3>
+            <p>Led UX + implementation resulting in a 22% increase in task completion.</p>
+            <span>Next.js · Design Systems · A/B Testing</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="experience container" id="experience">
+        <h2>Experience Highlights</h2>
+        <ul>
+          <li>Senior Software Engineer, Northstar Labs (2021–Present)</li>
+          <li>Software Engineer, Harbor Tech (2018–2021)</li>
+          <li>B.S. in Computer Science, University of Washington</li>
+        </ul>
+      </section>
+
+      <section class="contact container" id="contact">
+        <h2>Get in Touch</h2>
+        <p>If you’d like to collaborate or just say hi, I’d love to hear from you.</p>
+        <a class="btn btn-primary" href="mailto:alex@example.com">alex@example.com</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Alex Carter. Built with care.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
